@@ -1,0 +1,5 @@
+Flight{id=1, city='Kyiv', distance=750 km}
+Flight{id=2, city='Warsaw', distance=450 km}
+Flight{id=3, city='London', distance=2400 km}
+Flight{id=4, city='Odessa', distance=480 km}
+Flight{id=5, city='Paris', distance=2100 km}

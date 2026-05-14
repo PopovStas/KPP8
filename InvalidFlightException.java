@@ -1,0 +1,7 @@
+package lab8;
+
+public class InvalidFlightException extends Exception {
+    public InvalidFlightException(String message) {
+        super(message);
+    }
+}
